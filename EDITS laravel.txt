@@ -1,0 +1,11 @@
+CREAR composer/laravel
+	composer create-project laravel/laravel .
+	php artisan make_model Mascota -mcr
+	luego= php artisan serve
+--database/migrations/2026
+1. app/models/mascota.php
+1. .env info de database
+2. app/http/Controllers/MascotaController.php
+3. app/models/mascota.php
+4. orutes/web.php
+5. resources/views/mascotas
